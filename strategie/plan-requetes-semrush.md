@@ -139,17 +139,87 @@ Priorités : `cgp paris`, `cgp lyon`, `cgp bordeaux`, `conseiller en gestion de 
 
 ---
 
-## Planning sur 7 jours
+# Élargissement : au-delà des annuaires de CGP
+
+Les blocs A à F couvrent la marketplace CGP. Les blocs G à M élargissent à **tout l'écosystème patrimonial** :
+les autres acteurs qui captent l'épargnant, le côté B2B (les CGP eux-mêmes, cœur du « vendeur de pelles »),
+les métiers voisins, les modèles de marketplace à copier et la francophonie.
+
+Pour ces domaines, une **analyse rapide** suffit : B1 (vue d'ensemble), B3 filtré top 10, B6 (top pages), B9 (liens), B15 (Google Ads).
+
+## Bloc G : les autres acteurs qui captent l'épargnant
+
+| Catégorie | Domaines | Ce qu'on cherche |
+|---|---|---|
+| **G1. Fintechs et gestion pilotée** | finary.com, nalo.fr, yomoni.fr, ramify.fr, goodvest.fr | Leur stratégie de contenu, leurs simulateurs, leurs requêtes payantes : ce sont les concurrents des CGP pour l'épargnant |
+| **G2. Comparateurs et courtiers en placements** | meilleurtaux.com (rubrique placement), mieuxplacer.com, moneyvox.fr, assurances-vie comparateurs trouvés en B8 | Qui monétise déjà l'épargnant et à quel coût par clic |
+| **G3. Grands médias argent et patrimoine** | capital.fr, boursorama.com, leparticulier.lefigaro.fr, mieuxvivre-votreargent.fr, investir.lesechos.fr | Les pages patrimoine qui rapportent le plus de trafic : modèles de contenu et partenaires presse possibles |
+| **G4. Sites publics et juridiques** | service-public.fr, notaires.fr, impots.gouv.fr, legalstart.fr | Sur quelles requêtes (succession, donation) ils dominent : inutile de les attaquer de front |
+| **G5. Forums et communautés** | forum.boursorama.com, reddit.com (r/vosfinances), moneyvox.fr (forum) | Les questions réelles des épargnants, et les sources très citées par les LLM |
+
+## Bloc H : le côté CGP (B2B, cœur du « vendeur de pelles »)
+
+**H1. Requêtes tapées par les CGP eux-mêmes** (volume, coût par clic, qui est classé) :
+`logiciel cgp` · `logiciel gestion de patrimoine` · `crm cgp` · `crm gestion de patrimoine` · `logiciel bilan patrimonial` · `agrégateur patrimoine cgp` · `lettre de mission cgp` · `document d'entrée en relation cgp` · `rapport d'adéquation` · `déclaration d'adéquation modèle` · `kyc cgp` · `lcb-ft cgp` · `formation dda` · `formation continue cif` · `heures dda` · `devenir cgp` · `devenir cgp indépendant` · `créer son cabinet de gestion de patrimoine` · `statut cif` · `carte orias` · `rc pro cgp` · `rétrocessions cgp` · `honoraires cgp` · `trouver des clients cgp` · `prospection cgp` · `leads cgp` · `marketing cgp` · `site internet cgp` · `linkedin cgp` · `cession cabinet cgp` · `rachat portefeuille cgp` · `valorisation cabinet cgp` · `plateforme cgp` · `groupement cgp` · `recrutement cgp` · `salaire cgp`
+
+**H2. Médias et acteurs professionnels** (analyse rapide) : professioncgp.com, gestiondefortune.com, les éditeurs de logiciels CGP qui apparaîtront sur `logiciel cgp` (récupérés via la SERP en H1).
+
+**H3. Qui achète des publicités sur ces requêtes** : [Recherche publicitaire] sur `logiciel cgp`, `crm cgp`, `leads cgp`, `formation dda`.
+→ Liste des éditeurs et prestataires qui paient déjà pour toucher les CGP : concurrents, partenaires ou cibles de rachat.
+
+## Bloc I : les métiers voisins (élargir la marketplace plus tard)
+
+Mêmes requêtes que D1 (« métier + ville », sur 10 grandes villes) et D5, pour mesurer s'il existe une demande comparable :
+- **Notaire** : `notaire {ville}`, `notaire succession {ville}`
+- **Avocat fiscaliste** : `avocat fiscaliste {ville}`
+- **Expert-comptable** : `expert comptable {ville}`, `expert comptable lmnp`
+- **Courtier immobilier et crédit** : `courtier immobilier {ville}`, `courtier crédit {ville}`
+- **Conseiller en investissement immobilier** : `conseiller investissement immobilier {ville}`
+- **Family office** : `family office`, `family office {ville}`
+
+→ Permet de juger si PatrimoineCheck peut devenir à terme la plateforme de tous les conseillers du patrimoine, pas seulement des CGP.
+
+## Bloc J : les modèles de marketplace à copier
+
+Analyse de la **structure de pages** (B6, top pages) et des **mots-clés « métier + ville »** de marketplaces qui ont réussi :
+- superprof.fr (le modèle du post LinkedIn)
+- justifit.fr et les annuaires d'avocats équivalents trouvés en B8
+- pagesjaunes.fr (rubrique gestion de patrimoine)
+- les annuaires d'experts-comptables et de notaires trouvés en I
+
+→ On copie leur architecture d'URL, leur nombre de pages par ville et le type de pages qui rapporte le plus.
+
+## Bloc K : la francophonie
+
+Bases de données Semrush **`be`, `ch`, `lu`, `ca`** sur un échantillon de 20 requêtes (`gestion de patrimoine`, `conseiller patrimoine {grande ville}`, `simulateur succession`, `planificateur financier` pour le Québec, `conseiller financier indépendant`).
+→ Mesurer la taille des marchés belge, suisse, luxembourgeois et québécois avant d'y penser.
+
+## Bloc L : la saisonnalité et les tendances
+
+Pour les 50 requêtes principales : **tendance sur 12 mois** (colonne Tendance).
+→ Repérer les pics (déclaration d'impôts en avril-mai, fin d'année pour la défiscalisation, réformes fiscales) pour caler le calendrier de contenus et de publicités.
+
+## Bloc M : le contenu qui marche (matière pour les pages et les LLM)
+
+- [Topic Research] sur `gestion de patrimoine`, `succession`, `donation`, `retraite`, `cgp` : sujets, titres et questions qui génèrent du trafic.
+- Onglet **Questions** du Keyword Magic Tool pour chaque famille D1 à D5 et H1.
+- Si le module de visibilité IA est disponible : quelles marques sont citées par les assistants IA sur « comment choisir un cgp » et « meilleur cgp {ville} ».
+
+---
+
+## Planning sur 7 jours (version élargie)
+
+L'essai est court : on garde l'ordre de priorité **annuaires → requêtes épargnants → B2B → reste**.
 
 | Jour | Tâches |
 |---|---|
-| **J1** | Connexion du connecteur et test sur un domaine. Si refus, passage aux exports CSV. Bloc B (B1 à B6) sur les 6 cibles A1. |
-| **J2** | Bloc B (B7 à B16) sur A1. Bloc B (B1, B3, B6, B9) sur A2. |
-| **J3** | Bloc C (Gaps). Bloc B rapide (B1, B9) sur A3 et A4. Ajouter les nouveaux annuaires trouvés en B8. |
-| **J4** | Bloc D1 et D2. |
-| **J5** | Bloc D3, D4, D5, D6. |
-| **J6** | Bloc D7 (Keyword Magic Tool, exports complets) et bloc F. |
-| **J7** | Bloc E (SERP). **Tout exporter en CSV** avant la fin de l'essai. Résiliation. |
+| **J1** | Connexion et test. Bloc B complet sur les 6 cibles A1. |
+| **J2** | Bloc B rapide sur A2, A3, A4. Bloc C (Gaps). |
+| **J3** | Bloc D1, D2, D3. |
+| **J4** | Bloc D4, D5, D6, D7, F. |
+| **J5** | Bloc H (B2B) et bloc G (analyse rapide des 20 domaines). |
+| **J6** | Blocs I, J, K, L, M. |
+| **J7** | Bloc E (SERP) sur les 30 requêtes clés + les 10 principales de H1. **Tout exporter en CSV**. Résiliation. |
 
 > **Avant la fin de l'essai : tout exporter.** Les données ne seront plus accessibles après la résiliation.
 
@@ -162,3 +232,6 @@ Priorités : `cgp paris`, `cgp lyon`, `cgp bordeaux`, `conseiller en gestion de 
 3. **Estimation du potentiel de trafic et de la valeur des prospects** de PatrimoineCheck à 12 et 24 mois.
 4. **Liste des concurrents et des sites à démarcher** (liens et partenariats).
 5. **Plan des 50 premières pages** à créer (URL, mot-clé cible, type de page).
+6. **Carte du marché B2B** : demande des CGP par besoin (logiciel, conformité, prospection, formation, cession), avec les acteurs déjà présents et ceux qui achètent de la publicité.
+7. **Taille des marchés adjacents** (notaires, avocats, experts-comptables, courtiers) et de la francophonie, pour décider des extensions futures.
+8. **Calendrier éditorial et publicitaire** calé sur la saisonnalité.
