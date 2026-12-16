@@ -124,7 +124,7 @@ D'après les études Semrush déjà faites (novembre 2026) :
 | 6 à 8 | 127 |
 | 4 à 5 | 7 |
 
-- **94 cabinets ont 11 points ou plus.** Presque tous sont adhérents de la CNCGP, seul cas où les 4 points du critère 3 sont vérifiables automatiquement.
+- **94 cabinets ont 11 points ou plus.** Ce sont tous des adhérents de la CNCGP (94 sur 97) : sans les 4 points du critère 3, le maximum est de 9. C'est le seul cas où les 4 points du critère 3 sont vérifiables automatiquement.
 - **Les 159 autres cabinets locaux ont encore 4 points en suspens** (association à vérifier dans les annuaires Anacofi, CNCEF et Compagnie des CGP). Une fois ce point vérifié, jusqu'à 202 cabinets peuvent atteindre 11.
 - **3 cabinets sont à exclure si la radiation publiée au BODACC est confirmée** (critère 6 éliminatoire), dont OL Patrimoine, radié en 2017 selon le BODACC mais actif selon Sirene.
 - **Présélection conseillée pour janvier** : les 94 cabinets à 11 points ou plus, puis les cabinets non CNCGP qui atteignent 11 après la vérification des associations. Sur ces cabinets : ORIAS, sanctions, site, puis appel mystère pour les 15 à 20 meilleurs.
