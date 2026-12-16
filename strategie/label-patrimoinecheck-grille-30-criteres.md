@@ -1,0 +1,114 @@
+# Label PatrimoineCheck : grille de 30 critères et plan pour un premier palmarès en janvier
+
+*Version de travail du 16 décembre 2026. Les pondérations et les seuils sont des propositions à ajuster après un test sur 20 cabinets. Les points réglementaires sont à faire valider par un juriste avant publication.*
+
+## 1. Principe
+
+- **100 points**, répartis en 6 familles.
+- **Trois modes de collecte** : données publiques (D), lecture du site du cabinet (S), appel ou demande mystère (M).
+- **Deux étages** : les 24 critères D et S sont notés pour tous les cabinets du périmètre, sans rien leur demander. Les 6 critères M ne sont passés que sur les cabinets présélectionnés.
+- **Critères éliminatoires** : 1, 2, 5 et 6. Un cabinet qui échoue sur l'un d'eux ne peut pas être labellisé, quel que soit son score.
+
+## 2. Les 30 critères
+
+### A. Conformité et sérieux réglementaire (20 points)
+
+| # | Critère | Ce qu'on vérifie | Collecte |
+|---|---|---|---|
+| 1 | Inscription ORIAS valide | Immatriculation active à la date du contrôle | D |
+| 2 | Statuts cohérents avec l'offre | Les statuts détenus (conseil en investissements financiers, courtage en assurance, crédit) couvrent ce que le cabinet vend sur son site | D + S |
+| 3 | Association professionnelle agréée | Adhésion à la CNCGP, l'Anacofi, la CNCEF Patrimoine ou la Compagnie des CGP | D |
+| 4 | Carte professionnelle immobilière | Carte de transaction valide si le cabinet propose de l'immobilier | D |
+| 5 | Absence de sanction | Aucune sanction AMF ou ACPR, aucune présence sur les listes noires | D |
+| 6 | Absence de procédure collective | Ni redressement ni liquidation en cours (BODACC) | D |
+
+### B. Solidité et ancienneté (12 points)
+
+| # | Critère | Ce qu'on vérifie | Collecte |
+|---|---|---|---|
+| 7 | Ancienneté du cabinet | Années depuis la création de la société | D |
+| 8 | Stabilité des dirigeants | Pas de changement répété de dirigeant ni de société « reprise » récemment | D |
+| 9 | Comptes déposés | Comptes annuels déposés au greffe, à jour | D |
+| 10 | Santé financière | Capitaux propres positifs, quand les comptes sont publics | D |
+| 11 | Taille de l'équipe | Nombre de conseillers identifiés (continuité en cas d'absence ou de départ) | D + S |
+
+### C. Transparence sur la rémunération et l'indépendance (22 points)
+
+| # | Critère | Ce qu'on vérifie | Collecte |
+|---|---|---|---|
+| 12 | Honoraires affichés | Une grille ou des fourchettes de prix sont publiées sur le site | S |
+| 13 | Mode de rémunération expliqué | Le site dit clairement si le cabinet est payé par honoraires, par commissions, ou les deux | S |
+| 14 | Statut « indépendant » ou non | Le cabinet indique s'il conseille de façon indépendante au sens réglementaire, sans ambiguïté | S |
+| 15 | Liens capitalistiques déclarés | Appartenance à un groupe, un réseau ou un fabricant de produits clairement indiquée | D + S |
+| 16 | Partenaires et fournisseurs nommés | Liste des assureurs, plateformes et sociétés de gestion utilisés | S |
+| 17 | Mentions légales complètes | Numéro ORIAS, assurance responsabilité civile professionnelle, médiateur de la consommation, autorités de contrôle | S |
+
+### D. Compétences et étendue du conseil (16 points)
+
+| # | Critère | Ce qu'on vérifie | Collecte |
+|---|---|---|---|
+| 18 | Conseillers nommés | Chaque conseiller est identifié par son nom, avec son parcours | S |
+| 19 | Diplômes | Master en gestion de patrimoine ou équivalent pour les conseillers | S |
+| 20 | Certifications | Certification CGPC, norme ISO 22222 ou équivalent | D + S |
+| 21 | Étendue des domaines couverts | Placements, retraite, transmission, fiscalité, immobilier, protection du dirigeant | S |
+| 22 | Travail avec les autres professions | Collaboration affichée avec notaires, avocats, experts-comptables | S |
+
+### E. Qualité de l'information donnée au public (10 points)
+
+| # | Critère | Ce qu'on vérifie | Collecte |
+|---|---|---|---|
+| 23 | Démarche expliquée | Le site décrit les étapes : bilan, recommandations écrites, suivi | S |
+| 24 | Contenu pédagogique | Articles ou guides à jour, pas seulement des pages de vente | S |
+| 25 | Promesses raisonnables | Aucun rendement garanti, aucune promesse de défiscalisation sans mention des risques | S |
+| 26 | Avis clients | Note et nombre d'avis Google, et réponses du cabinet aux avis négatifs | D |
+
+### F. Appel mystère (20 points)
+
+| # | Critère | Ce qu'on vérifie | Collecte |
+|---|---|---|---|
+| 27 | Délai de réponse | Réponse à une demande écrite sous 2 jours ouvrés | M |
+| 28 | Découverte avant conseil | Le conseiller pose des questions sur la situation, les objectifs et l'horizon avant de parler de solution | M |
+| 29 | Clarté sur la rémunération | Réponse nette et chiffrée à la question « comment êtes-vous payé ? » | M |
+| 30 | Aucune vente forcée | Pas de produit poussé dès le premier échange, pas de pression, risques mentionnés | M |
+
+Les critères 27 à 30 sont notés sur un scénario identique pour tous les cabinets, par exemple : « je viens d'hériter de 150 000 €, je ne sais pas quoi en faire ».
+
+## 3. Ce qui est faisable pour janvier
+
+| Lot | Critères | Effort | Prêt pour janvier ? |
+|---|---|---|---|
+| Données publiques | 1, 3, 5, 6, 7, 8, 9, 10 | Automatisable (registre des entreprises, BODACC, ORIAS, annuaires des associations) | Oui |
+| Lecture des sites | 2, 4, 11 à 25 | 15 à 20 minutes par cabinet, en partie automatisable | Oui, sur un périmètre limité |
+| Avis | 26 | Relevé manuel ou outil | Oui |
+| Appel mystère | 27 à 30 | 30 à 45 minutes par cabinet, étalé sur 2 à 3 semaines | Oui, sur 50 à 80 cabinets au maximum |
+
+**Périmètre conseillé pour la première édition** : les 10 plus grandes villes, soit 300 à 500 cabinets passés sur les 26 critères D et S, puis les 60 à 80 meilleurs passés à l'appel mystère, pour 20 à 30 labellisés. C'est le même taux de sélection que les labels de Challenges (environ 1 sur 4 parmi les finalistes).
+
+**Calendrier**
+
+| Semaine | Étape |
+|---|---|
+| 16 – 22 décembre | Figer la grille et les barèmes, tester sur 20 cabinets |
+| 23 décembre – 5 janvier | Collecte des données publiques et lecture des sites |
+| 6 – 23 janvier | Appels mystères (les cabinets répondent peu pendant les fêtes) |
+| 26 – 30 janvier | Vérifications, information des lauréats, publication |
+
+Une publication **fin janvier** est tenable. Avant le 15 janvier, il faudrait renoncer à l'appel mystère ou le réduire à la demande écrite (critère 27).
+
+## 4. Règles pour que le label soit défendable
+
+1. **Méthode publiée** : les 30 critères, les barèmes et la date de collecte sont en ligne.
+2. **Liste positive uniquement** : on publie les labellisés, pas les mauvaises notes. Classer nommément des cabinets en bas de tableau expose à des actions en dénigrement.
+3. **Note jamais payante** : aucun cabinet ne paie pour être évalué. Seuls l'usage du logo et le kit de communication peuvent être facturés, et c'est écrit.
+4. **Séparation avec le commercial** : être client de PatrimoineCheck n'apporte aucun point. Les cabinets fondateurs sont évalués comme les autres.
+5. **Droit de réponse** : chaque cabinet peut consulter sa fiche et signaler une erreur factuelle, corrigée sous un délai fixe.
+6. **Preuves conservées** : captures d'écran des sites et comptes rendus datés des appels.
+7. **Label valable un an**, retiré en cas de sanction ou de procédure collective.
+
+## 5. Points à trancher
+
+- **Unité notée** : le cabinet (recommandé, les données existent) ou le conseiller individuel.
+- **Indépendance** : en faire un critère noté (proposition actuelle) ou une catégorie séparée « cabinets indépendants » et « cabinets non indépendants ».
+- **Catégories du palmarès** : par ville, par spécialité (transmission, dirigeants, retraite), ou un classement national unique pour la première édition.
+- **Enregistrement des appels** : ne pas enregistrer sans validation juridique ; un compte rendu écrit daté suffit pour la première édition.
+- **Média partenaire** : la grille doit pouvoir être présentée telle quelle au Revenu ou à un autre titre.
