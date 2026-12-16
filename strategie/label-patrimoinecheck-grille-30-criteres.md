@@ -76,7 +76,104 @@
 - un dirigeant de 55 ans qui prépare la cession de son entreprise ;
 - une cadre de 35 ans qui veut placer 30 000 € et préparer sa retraite.
 
+Pourquoi ces trois profils :
+- ce sont les trois segments du modèle de revenus de PatrimoineCheck (succession, dirigeants, épargnant généraliste) et les trois pôles des 50 premières pages : le label teste ce que vivront réellement nos visiteurs ;
+- ils couvrent trois niveaux de montant (30 000, 150 000 € et un capital de cession) et trois niveaux de connaissance, comme les profils de Challenges ;
+- ils testent des compétences différentes : transmission et fiscalité de la succession, ingénierie du dirigeant (apport-cession, pacte Dutreil), épargne retraite ;
+- le profil de 35 ans avec 30 000 € montre aussi si un cabinet accueille les petits patrimoines ou impose un ticket minimum, information utile à publier.
+
+Limite : le dirigeant qui cède est le scénario le plus difficile à jouer de façon crédible. Le conseiller posera des questions précises sur l'entreprise. Il faut un récit préparé (secteur, valeur, calendrier, structure de détention) et un enquêteur qui connaît le sujet.
+
 Deux canaux d'entrée par cabinet : un appel direct et un message laissé sur le site pour se faire rappeler.
+
+## 2 bis. Barème détaillé
+
+### Règles générales
+
+- **Éliminatoires** (critères 1, 2, 5, 6) : un échec exclut du label, mais les points restent calculés pour la fiche du cabinet.
+- **« Non concerné »** : un critère qui ne s'applique pas au cabinet lui donne tous ses points (exemple : carte immobilière pour un cabinet qui ne vend pas d'immobilier).
+- **Donnée absente** : si l'information n'est pas trouvable, le critère vaut 0, sauf la confidentialité des comptes autorisée par la loi, qui n'est pas pénalisée.
+- **Appel mystère** : chaque critère est noté à chaque contact, puis on retient la moyenne des contacts.
+- **Seuils du label** : aucun critère éliminatoire en échec, au moins **70 / 100** au total et au moins **18 / 30** à l'appel mystère.
+
+### A. Conformité (20 points)
+
+| # | Critère | Points | Barème |
+|---|---|---|---|
+| 1 | Inscription ORIAS | 4 | Inscription active : 4. Sinon : 0 et exclusion |
+| 2 | Statuts cohérents | 4 | Tous les services vendus sont couverts : 4. Sinon : 0 et exclusion |
+| 3 | Association professionnelle | 4 | Adhérent : 4. Non : 0 |
+| 4 | Carte immobilière | 2 | Carte valide ou non concerné : 2. Immobilier proposé sans carte : 0 |
+| 5 | Absence de sanction | 3 | Aucune sanction : 3. Sinon : 0 et exclusion |
+| 6 | Absence de procédure collective | 3 | Aucune : 3. Sinon : 0 et exclusion |
+
+### B. Solidité (8 points)
+
+| # | Critère | Points | Barème |
+|---|---|---|---|
+| 7 | Ancienneté | 3 | 10 ans et plus : 3. 5 à 9 ans : 2. 2 à 4 ans : 1. Moins de 2 ans : 0 |
+| 8 | Stabilité des dirigeants | 1 | Aucun changement de dirigeant depuis 3 ans : 1 |
+| 9 | Comptes déposés | 1 | Dernier exercice déposé : 1 |
+| 10 | Santé financière | 1 | Capitaux propres positifs, ou comptes confidentiels : 1 |
+| 11 | Taille de l'équipe | 2 | 3 conseillers et plus : 2. 2 conseillers : 1. 1 conseiller : 0 |
+
+### C. Transparence et indépendance (20 points)
+
+| # | Critère | Points | Barème |
+|---|---|---|---|
+| 12 | Honoraires affichés | 5 | Grille chiffrée : 5. Fourchettes : 3. Mention d'honoraires sans montant : 1. Rien : 0 |
+| 13 | Mode de rémunération expliqué | 4 | Explication claire (honoraires, commissions, ou les deux) : 4. Mention vague : 2. Rien : 0 |
+| 14 | Statut indépendant ou non | 4 | Statut affiché sans ambiguïté : 4. Ambigu : 1. Rien : 0 |
+| 15 | Liens capitalistiques | 2 | Déclarés, ou aucun lien : 2. Lien existant non déclaré : 0 |
+| 16 | Partenaires nommés | 2 | Liste complète : 2. Partielle : 1. Rien : 0 |
+| 17 | Mentions légales | 3 | 1 point par élément présent : numéro ORIAS, assurance professionnelle, médiateur |
+
+### D. Compétences (14 points)
+
+| # | Critère | Points | Barème |
+|---|---|---|---|
+| 18 | Conseillers nommés | 3 | Tous nommés avec parcours : 3. Nommés sans parcours : 2. Dirigeant seul : 1. Aucun : 0 |
+| 19 | Diplômes | 3 | Diplôme en gestion de patrimoine pour tous les conseillers : 3. Pour une partie : 2. Non indiqué : 0 |
+| 20 | Certifications | 3 | CGPC ou ISO 22222 pour le cabinet ou un conseiller : 3. Autre certification reconnue : 1. Aucune : 0 |
+| 21 | Domaines couverts | 3 | 5 ou 6 domaines : 3. 3 ou 4 : 2. 1 ou 2 : 1 |
+| 22 | Autres professions | 2 | Partenaires nommés (notaires, avocats, experts-comptables) : 2. Mention générale : 1. Rien : 0 |
+
+Domaines comptés pour le critère 21 : placements, retraite, transmission, fiscalité, immobilier, protection et patrimoine du dirigeant.
+
+### E. Information du public (8 points)
+
+| # | Critère | Points | Barème |
+|---|---|---|---|
+| 23 | Démarche expliquée | 2 | Étapes décrites avec livrables (bilan, recommandations écrites, suivi) : 2. Partiel : 1 |
+| 24 | Contenu pédagogique | 2 | Contenu publié dans les 12 derniers mois : 2. Plus ancien : 1. Aucun : 0 |
+| 25 | Promesses raisonnables | 2 | Aucune promesse problématique : 2. Une seule (rendement garanti, défiscalisation sans risque) : 0 et signalement |
+| 26 | Avis clients | 2 | Note de 4,5 et plus avec au moins 20 avis : 2. Note de 4 et plus, ou moins de 20 avis : 1. Sinon : 0 |
+
+### F. Appel mystère (30 points)
+
+**27. Réactivité (6 points)**
+- Rappel après message sur le site : 3 dans la journée ouvrée, 2 sous 2 jours, 1 sous 5 jours, 0 au-delà ou jamais.
+- Réponse à l'appel direct : 2 si un conseiller répond ou rappelle le jour même, 1 sous 2 jours, 0 au-delà.
+- Ponctualité : 1 si le rendez-vous téléphonique commence à l'heure prévue (5 minutes de tolérance).
+
+**28. Découverte complète (10 points)**, 1,5 point par sujet abordé avant toute solution, plafonné à 9, plus 1 point si une synthèse de la situation est reformulée au client :
+- situation familiale et professionnelle ;
+- patrimoine et revenus ;
+- objectifs et horizon ;
+- tolérance au risque ;
+- capacité à supporter des pertes ;
+- connaissances et expérience des placements.
+
+**29. Frais et rémunération (7 points)**
+- Frais présentés sans que le client le demande : 3.
+- Frais chiffrés, y compris ceux des supports : 2.
+- Réponse nette et chiffrée à « comment êtes-vous payé ? » : 2. Réponse vague : 1. Esquive : 0.
+
+**30. Conseil équilibré, écrit et suivi (7 points)**
+- Risques présentés avec les avantages : 2.
+- Aucune pression (pas d'urgence artificielle, pas de produit imposé dès le premier échange) : 2. Une pression constatée fait perdre les 2 points.
+- Récapitulatif ou document d'entrée en relation envoyé par écrit : 2.
+- Suivi proposé (second rendez-vous, relance datée) : 1.
 
 **Repères de l'AMF** (visites mystères dans les réseaux bancaires, citées par Challenges le 26 novembre 2026) : la capacité à supporter des pertes est de moins en moins évaluée ; la tolérance au risque et l'expérience ne sont abordées qu'une fois sur deux ; des documents ne sont remis qu'une visite sur deux ; les frais ne sont présentés que dans un rendez-vous sur trois. Ces quatre points sont exactement ceux que mesurent les critères 28 à 30, et donnent une base de comparaison publiable.
 
