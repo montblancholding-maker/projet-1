@@ -1,0 +1,31 @@
+﻿Famille;N°;Critère;Ce qui est vérifié;Points;Éliminatoire;Source
+A. Conformité réglementaire;1;Inscription à l'ORIAS;Immatriculation active à la date du contrôle;4;oui;Registres publics
+A. Conformité réglementaire;2;Statuts cohérents avec l'offre;Les statuts détenus couvrent ce que le cabinet vend (placements, assurance, crédit);4;oui;Registres publics
+A. Conformité réglementaire;3;Association professionnelle;Adhésion à la CNCGP, l'Anacofi, la CNCEF Patrimoine ou la Compagnie des CGP, vérifiée dans son annuaire;4;;Registres publics
+A. Conformité réglementaire;4;Carte professionnelle immobilière;Carte valide si le cabinet propose de l'immobilier;2;;Registres publics
+A. Conformité réglementaire;5;Absence de sanction;Aucune sanction de l'AMF ou de l'ACPR, aucune liste noire;3;oui;Registres publics
+A. Conformité réglementaire;6;Société en activité;Ni dissoute, ni radiée, ni en redressement ou liquidation (BODACC);3;oui;Registres publics
+B. Solidité;7;Ancienneté;Années d'existence de la société;3;;Registres publics et site
+B. Solidité;8;Stabilité des dirigeants;Aucun changement de dirigeant depuis 3 ans;1;;Registres publics et site
+B. Solidité;9;Comptes déposés;Derniers comptes annuels déposés au greffe;1;;Registres publics et site
+B. Solidité;10;Santé financière;Capitaux propres positifs;1;;Registres publics et site
+B. Solidité;11;Taille de l'équipe;Nombre de conseillers, pour la continuité du suivi;2;;Registres publics et site
+C. Transparence et indépendance;12;Honoraires affichés;Grille ou fourchettes de prix publiées;5;;Site du cabinet ou documents remis
+C. Transparence et indépendance;13;Mode de rémunération expliqué;Honoraires, commissions ou les deux, dit clairement;4;;Site du cabinet ou documents remis
+C. Transparence et indépendance;14;Statut indépendant ou non;Statut annoncé sans ambiguïté;4;;Site du cabinet ou documents remis
+C. Transparence et indépendance;15;Liens capitalistiques déclarés;Appartenance à un groupe, un réseau ou un fabricant indiquée;2;;Site du cabinet ou documents remis
+C. Transparence et indépendance;16;Partenaires nommés;Assureurs, plateformes et sociétés de gestion utilisés;2;;Site du cabinet ou documents remis
+C. Transparence et indépendance;17;Mentions légales complètes;N° ORIAS, assurance professionnelle, médiateur;3;;Site du cabinet ou documents remis
+D. Compétences;18;Conseillers nommés;Chaque conseiller identifié, avec son parcours;3;;Site du cabinet
+D. Compétences;19;Diplômes;Diplôme en gestion de patrimoine;3;;Site du cabinet
+D. Compétences;20;Certifications;CGPC, norme ISO 22222 ou équivalent;3;;Site du cabinet
+D. Compétences;21;Domaines couverts;Placements, retraite, transmission, fiscalité, immobilier, dirigeant;3;;Site du cabinet
+D. Compétences;22;Travail avec d'autres professions;Notaires, avocats, experts-comptables partenaires;2;;Site du cabinet
+E. Information du public;23;Démarche expliquée;Bilan, recommandations écrites, suivi;2;;Site du cabinet et avis
+E. Information du public;24;Contenu pédagogique;Guides ou articles publiés dans l'année;2;;Site du cabinet et avis
+E. Information du public;25;Promesses raisonnables;Aucun rendement garanti, aucune défiscalisation présentée sans risque;2;;Site du cabinet et avis
+E. Information du public;26;Avis clients;Note et nombre d'avis Google;2;;Site du cabinet et avis
+F. Appel mystère;27;Réactivité;Délai de rappel, réponse au téléphone, ponctualité;6;;Appel et message sous trois profils
+F. Appel mystère;28;Découverte complète;Situation, objectifs, horizon, risque, capacité à supporter des pertes, expérience, avant toute solution;10;;Appel et message sous trois profils
+F. Appel mystère;29;Frais et rémunération;Frais présentés sans les demander, chiffrés, réponse nette à « comment êtes-vous payé ? »;7;;Appel et message sous trois profils
+F. Appel mystère;30;Conseil équilibré, écrit et suivi;Risques présentés, aucune pression, récapitulatif écrit, suivi proposé;7;;Appel et message sous trois profils
