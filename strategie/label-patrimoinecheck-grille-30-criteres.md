@@ -8,6 +8,7 @@
 - **Trois modes de collecte** : données publiques (D), lecture du site du cabinet (S), appel ou demande mystère (M).
 - **Deux étages** : les 24 critères D et S sont notés pour tous les cabinets du périmètre, sans rien leur demander. Les 6 critères M ne sont passés que sur les cabinets présélectionnés.
 - **Critères éliminatoires** : 1, 2, 5 et 6. Un cabinet qui échoue sur l'un d'eux ne peut pas être labellisé, quel que soit son score.
+- **Ajustements après le test du Mans** (16 décembre 2026, voir `test-label-le-mans/resultats-test.md`) : condition « société en activité » ajoutée au critère 6, associations vérifiées à la main, documents remis acceptés comme preuve de transparence, comptes « non concernés » pour les sociétés récentes, échantillon tiré de la liste ORIAS.
 
 ## 2. Les 30 critères
 
@@ -17,10 +18,10 @@
 |---|---|---|---|
 | 1 | Inscription ORIAS valide | Immatriculation active à la date du contrôle | D |
 | 2 | Statuts cohérents avec l'offre | Les statuts détenus (conseil en investissements financiers, courtage en assurance, crédit) couvrent ce que le cabinet vend sur son site | D + S |
-| 3 | Association professionnelle agréée | Adhésion à la CNCGP, l'Anacofi, la CNCEF Patrimoine ou la Compagnie des CGP | D |
+| 3 | Association professionnelle agréée | Adhésion à la CNCGP, l'Anacofi, la CNCEF Patrimoine ou la Compagnie des CGP, vérifiée dans chacun des quatre annuaires (seul celui de la CNCGP est exploitable automatiquement) | D + manuel |
 | 4 | Carte professionnelle immobilière | Carte de transaction valide si le cabinet propose de l'immobilier | D |
 | 5 | Absence de sanction | Aucune sanction AMF ou ACPR, aucune présence sur les listes noires | D |
-| 6 | Absence de procédure collective | Ni redressement ni liquidation en cours (BODACC) | D |
+| 6 | Société en activité, sans procédure collective | Société non dissoute ni radiée selon les annonces du BODACC (le répertoire Sirene seul ne suffit pas), et ni redressement ni liquidation en cours | D |
 
 ### B. Solidité et ancienneté (8 points)
 
@@ -28,7 +29,7 @@
 |---|---|---|---|
 | 7 | Ancienneté du cabinet | Années depuis la création de la société | D |
 | 8 | Stabilité des dirigeants | Pas de changement répété de dirigeant ni de société « reprise » récemment | D |
-| 9 | Comptes déposés | Comptes annuels déposés au greffe, à jour | D |
+| 9 | Comptes déposés | Comptes annuels déposés au greffe, à jour ; non concerné pour une société de moins de 18 mois ou une entreprise individuelle | D |
 | 10 | Santé financière | Capitaux propres positifs, quand les comptes sont publics | D |
 | 11 | Taille de l'équipe | Nombre de conseillers identifiés (continuité en cas d'absence ou de départ) | D + S |
 
@@ -36,12 +37,12 @@
 
 | # | Critère | Ce qu'on vérifie | Collecte |
 |---|---|---|---|
-| 12 | Honoraires affichés | Une grille ou des fourchettes de prix sont publiées sur le site | S |
-| 13 | Mode de rémunération expliqué | Le site dit clairement si le cabinet est payé par honoraires, par commissions, ou les deux | S |
+| 12 | Honoraires affichés | Une grille ou des fourchettes de prix sont publiées sur le site, ou figurent dans les documents remis après l'appel mystère | S ou M |
+| 13 | Mode de rémunération expliqué | Le site ou les documents remis disent clairement si le cabinet est payé par honoraires, par commissions, ou les deux | S ou M |
 | 14 | Statut « indépendant » ou non | Le cabinet indique s'il conseille de façon indépendante au sens réglementaire, sans ambiguïté | S |
 | 15 | Liens capitalistiques déclarés | Appartenance à un groupe, un réseau ou un fabricant de produits clairement indiquée | D + S |
 | 16 | Partenaires et fournisseurs nommés | Liste des assureurs, plateformes et sociétés de gestion utilisés | S |
-| 17 | Mentions légales complètes | Numéro ORIAS, assurance responsabilité civile professionnelle, médiateur de la consommation, autorités de contrôle | S |
+| 17 | Mentions légales complètes | Numéro ORIAS, assurance responsabilité civile professionnelle, médiateur de la consommation, autorités de contrôle, sur le site ou dans le document d'entrée en relation | S ou M |
 
 ### D. Compétences et étendue du conseil (14 points)
 
@@ -93,6 +94,7 @@ Deux canaux d'entrée par cabinet : un appel direct et un message laissé sur le
 - **Éliminatoires** (critères 1, 2, 5, 6) : un échec exclut du label, mais les points restent calculés pour la fiche du cabinet.
 - **« Non concerné »** : un critère qui ne s'applique pas au cabinet lui donne tous ses points (exemple : carte immobilière pour un cabinet qui ne vend pas d'immobilier).
 - **Donnée absente** : si l'information n'est pas trouvable, le critère vaut 0, sauf la confidentialité des comptes autorisée par la loi, qui n'est pas pénalisée.
+- **Cabinet sans site** : pour les critères 12, 13 et 17, les documents envoyés après l'appel mystère (document d'entrée en relation, plaquette, grille d'honoraires) comptent comme preuve, avec le même barème. Les autres critères lus sur le site (14 à 16, 18 à 25) restent à 0. Un cabinet sans site peut ainsi atteindre le seuil de 70, à condition d'être transparent par écrit.
 - **Appel mystère** : chaque critère est noté à chaque contact, puis on retient la moyenne des contacts.
 - **Seuils du label** : aucun critère éliminatoire en échec, au moins **70 / 100** au total et au moins **18 / 30** à l'appel mystère.
 
@@ -102,10 +104,10 @@ Deux canaux d'entrée par cabinet : un appel direct et un message laissé sur le
 |---|---|---|---|
 | 1 | Inscription ORIAS | 4 | Inscription active : 4. Sinon : 0 et exclusion |
 | 2 | Statuts cohérents | 4 | Tous les services vendus sont couverts : 4. Sinon : 0 et exclusion |
-| 3 | Association professionnelle | 4 | Adhérent : 4. Non : 0 |
+| 3 | Association professionnelle | 4 | Adhérent, vérifié dans l'annuaire de l'association : 4. Non adhérent dans aucun des quatre annuaires : 0 |
 | 4 | Carte immobilière | 2 | Carte valide ou non concerné : 2. Immobilier proposé sans carte : 0 |
 | 5 | Absence de sanction | 3 | Aucune sanction : 3. Sinon : 0 et exclusion |
-| 6 | Absence de procédure collective | 3 | Aucune : 3. Sinon : 0 et exclusion |
+| 6 | Société en activité, sans procédure collective | 3 | En activité et sans procédure : 3. Dissoute, radiée ou en procédure collective : 0 et exclusion |
 
 ### B. Solidité (8 points)
 
@@ -113,7 +115,7 @@ Deux canaux d'entrée par cabinet : un appel direct et un message laissé sur le
 |---|---|---|---|
 | 7 | Ancienneté | 3 | 10 ans et plus : 3. 5 à 9 ans : 2. 2 à 4 ans : 1. Moins de 2 ans : 0 |
 | 8 | Stabilité des dirigeants | 1 | Aucun changement de dirigeant depuis 3 ans : 1 |
-| 9 | Comptes déposés | 1 | Dernier exercice déposé : 1 |
+| 9 | Comptes déposés | 1 | Dernier exercice déposé, ou non concerné (société de moins de 18 mois, entreprise individuelle) : 1 |
 | 10 | Santé financière | 1 | Capitaux propres positifs, ou comptes confidentiels : 1 |
 | 11 | Taille de l'équipe | 2 | 3 conseillers et plus : 2. 2 conseillers : 1. 1 conseiller : 0 |
 
@@ -181,10 +183,13 @@ Domaines comptés pour le critère 21 : placements, retraite, transmission, fisc
 
 | Lot | Critères | Effort | Prêt pour janvier ? |
 |---|---|---|---|
-| Données publiques | 1, 3, 5, 6, 7, 8, 9, 10 | Automatisable (registre des entreprises, BODACC, ORIAS, annuaires des associations) | Oui |
+| Données automatiques | 6, 7, 8, 9, 10, et 3 pour les adhérents CNCGP | Automatisable (registre des entreprises, BODACC, annuaire CNCGP) | Oui, testé au Mans |
+| Vérifications manuelles | 1, 2, 3, 4, 5 | 5 à 10 minutes par cabinet : la recherche ORIAS est protégée contre les robots, les annuaires Anacofi et CNCEF ne sont pas exploitables automatiquement | Oui, à prévoir dans le planning |
 | Lecture des sites | 2, 4, 11 à 25 | 15 à 20 minutes par cabinet, en partie automatisable | Oui, sur un périmètre limité |
 | Avis | 26 | Relevé manuel ou outil | Oui |
 | Appel mystère | 27 à 30 | 30 à 45 minutes par cabinet, étalé sur 2 à 3 semaines | Oui, sur 50 à 80 cabinets au maximum |
+
+**Constitution de l'échantillon** : partir de la liste ORIAS des conseillers en investissements financiers de chaque ville (consultée à la main ou obtenue auprès de l'ORIAS), complétée par l'annuaire de la CNCGP. La recherche par nom dans le répertoire des entreprises ramène trop de sociétés civiles et de courtiers en assurance.
 
 **Périmètre conseillé pour la première édition** : les 10 plus grandes villes, soit 300 à 500 cabinets passés sur les 26 critères D et S, puis les 60 à 80 meilleurs passés à l'appel mystère, pour 20 à 30 labellisés. C'est le même taux de sélection que les labels de Challenges (environ 1 sur 4 parmi les finalistes).
 
