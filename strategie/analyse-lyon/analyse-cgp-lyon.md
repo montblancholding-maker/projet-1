@@ -110,3 +110,21 @@ D'après les études Semrush déjà faites (novembre 2026) :
 - **Recherche par nom** : un cabinet qui n'a ni « patrimoine » ni un mot proche dans son nom, et qui n'est pas à la CNCGP, n'est pas compté. Les adhérents de l'Anacofi, de la CNCEF et de la Compagnie des CGP sont donc sous-représentés.
 - **Bruit dans le registre** : quelques sociétés retenues ne sont pas des CGP (par exemple un cabinet d'expertise comptable en ligne classé en courtage). Les 48 réseaux et assureurs sont isolés dans un segment à part.
 - **Comptes** : seuls 104 cabinets sur 304 publient leur chiffre d'affaires ; la médiane ne porte que sur eux.
+
+## 8. Notes automatiques (13 points sur 100)
+
+*Calcul du 16 décembre 2026, détail dans `notes-automatiques-lyon.csv`. Critères 3 (association, CNCGP seulement), 6 (société en activité), 7 (ancienneté), 8 (stabilité des dirigeants), 9 (comptes déposés), 10 (santé financière). Les 87 autres points demandent l'ORIAS, la lecture des sites et l'appel mystère : ces notes ne servent qu'à présélectionner, jamais à publier.*
+
+| Note sur 13 | Cabinets locaux |
+|---|---|
+| 13 | 25 |
+| 12 | 41 |
+| 11 | 28 |
+| 9 à 10 | 28 |
+| 6 à 8 | 127 |
+| 4 à 5 | 7 |
+
+- **94 cabinets ont 11 points ou plus.** Presque tous sont adhérents de la CNCGP, seul cas où les 4 points du critère 3 sont vérifiables automatiquement.
+- **Les 159 autres cabinets locaux ont encore 4 points en suspens** (association à vérifier dans les annuaires Anacofi, CNCEF et Compagnie des CGP). Une fois ce point vérifié, jusqu'à 202 cabinets peuvent atteindre 11.
+- **3 cabinets sont à exclure si la radiation publiée au BODACC est confirmée** (critère 6 éliminatoire), dont OL Patrimoine, radié en 2017 selon le BODACC mais actif selon Sirene.
+- **Présélection conseillée pour janvier** : les 94 cabinets à 11 points ou plus, puis les cabinets non CNCGP qui atteignent 11 après la vérification des associations. Sur ces cabinets : ORIAS, sanctions, site, puis appel mystère pour les 15 à 20 meilleurs.
