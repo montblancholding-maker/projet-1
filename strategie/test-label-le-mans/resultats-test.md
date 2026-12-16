@@ -5,8 +5,8 @@
 ## 1. Ce qui a été testé
 
 - **Échantillon** : 20 cabinets du Mans et de sa périphérie (Saint-Pavace, Allonnes, La Suze-sur-Sarthe, Le Bailleul, Saint-Georges-du-Bois).
-  - 6 adhérents de la CNCGP, tirés de son annuaire (8 cabinets dans la Sarthe ; 2 n'ont pas été retrouvés dans le répertoire des entreprises sous leur nom).
-  - 14 sociétés repérées dans le répertoire des entreprises par leur activité (conseil, courtage) et leur nom (« patrimoine », « finance », « CGP »).
+  - 7 adhérents de la CNCGP, tirés de son annuaire (8 cabinets dans la Sarthe ; le 8e, Partners Patrimoine, a cessé son activité en octobre 2025 : voir leçon 9).
+  - 13 sociétés repérées dans le répertoire des entreprises par leur activité (conseil, courtage) et leur nom (« patrimoine », « finance », « CGP »).
 - **Critères notés automatiquement** : 3 (association, seulement pour la CNCGP), 6 (procédure collective), 7 (ancienneté), 8 (stabilité des dirigeants), 9 (comptes déposés), 10 (santé financière), soit **13 points sur 100**.
 - **Critères non notés** : tous les autres, faute d'accès automatique (voir section 3).
 
@@ -14,14 +14,14 @@
 
 | Points | Cabinets |
 |---|---|
-| 13 / 13 | Finances Sélection, JSC Conseils, Panthère |
+| 13 / 13 | ABF Conseil, Finances Sélection, JSC Conseils, Panthère |
 | 12 / 13 | FICOMA, L'Office du Patrimoine |
 | 11 / 13 | Hestia Conseil |
-| 7 à 9 / 13 | HBBH, Long Terme Finance, K. Merand, O.S.H. Patrimoine, Atlas Conseils, Carantic et Patrimoine, FD Patrimoine, Jean Claude Briant Finances, Proxiconseil Patrimoine |
+| 7 à 9 / 13 | HBBH, Long Terme Finance, K. Merand, O.S.H. Patrimoine, Atlas Conseils, Carantic et Patrimoine, FD Patrimoine, Proxiconseil Patrimoine |
 | 6 / 13 | Cardot Conseil Finance, Guillaume Andreani Patrimoine, MA CGP, Pacte Patrimonial (créés en 2025 ou 2026) |
 | À exclure | Match Patrimoine |
 
-Les six premiers sont les six adhérents de la CNCGP : c'est le seul cas où le critère 3 a pu être vérifié, d'où l'écart de 4 points. Ce classement ne dit donc rien de la qualité des autres cabinets.
+Les sept premiers sont les sept adhérents de la CNCGP : c'est le seul cas où le critère 3 a pu être vérifié, d'où l'écart de 4 points. Ce classement ne dit donc rien de la qualité des autres cabinets.
 
 ## 3. Ce que le test apprend
 
@@ -39,14 +39,16 @@ Les six premiers sont les six adhérents de la CNCGP : c'est le seul cas où le 
 
 **6. Les règles « non concerné » ont fonctionné.** Quatre cabinets créés en 2025 ou 2026 n'ont pas encore de comptes à déposer : ils n'ont pas été pénalisés sur ce critère, seulement sur l'ancienneté, ce qui est voulu.
 
-**7. Quelques signaux à vérifier avant toute publication** : un cabinet sans annonce de dépôt des comptes au BODACC depuis 2010 (FICOMA), un autre avec trois changements dans son administration en trois ans et une perte importante en 2024 (Jean Claude Briant Finances, dont l'activité réelle reste à confirmer). Ce sont des alertes, pas des conclusions : à vérifier au greffe avant de noter.
+**7. Quelques signaux à vérifier avant toute publication** : un cabinet sans annonce de dépôt des comptes au BODACC depuis 2010 (FICOMA), un autre avec trois changements dans son administration en trois ans et une perte importante en 2024 (Jean Claude Briant Finances, retiré depuis de l'échantillon : voir leçon 8). Ce sont des alertes, pas des conclusions : à vérifier au greffe avant de noter.
 
 **8. Aucun des 20 cabinets n'a de site officiel trouvable par recherche web** (recherche nominative du 16 décembre 2026). Les résultats ne renvoient qu'à des annuaires et comparateurs (Perlib, Cleerly, Finalib, Pages Jaunes, Mappy) ou à des pages de concurrents qui citent les cabinets pour se positionner sur « CGP Le Mans » (Rivaria Capital, Hagnéré Patrimoine). Conséquences :
 - les critères 11 à 25 (40 points) ne peuvent être notés que par les documents demandés pendant l'appel mystère : la règle « S ou M » ajoutée après le test devient le cas général, pas l'exception ;
 - un cabinet absent du web n'est pas forcément un mauvais cabinet : il faudra vérifier les fiches Google Maps (qui affichent parfois un site) avant de conclure ;
 - c'est aussi un argument commercial pour PatrimoineCheck : ces cabinets sont invisibles en ligne, une fiche vérifiée leur apporte une présence qu'ils n'ont pas.
 
-Jean Claude Briant Finances apparaît dans la presse comme un groupe d'investissement immobilier (enseigne Etoile du Maine, financement de la reprise des Nouvelles Galeries), pas comme un cabinet de conseil aux particuliers : **à retirer de l'échantillon** et à remplacer par ABF Conseil ou Partners Patrimoine (membres CNCGP du Mans non encore identifiés au répertoire Sirene).
+Jean Claude Briant Finances apparaît dans la presse comme un groupe d'investissement immobilier (enseigne Etoile du Maine, financement de la reprise des Nouvelles Galeries), pas comme un cabinet de conseil aux particuliers : **retiré de l'échantillon** et remplacé par **ABF Conseil** (SIREN 451775019, Le Mans, créé en 2004, adhérent CNCGP, comptes déposés chaque année au BODACC, dernier dépôt en juillet 2026) : 13 / 13 sur les points automatiques.
+
+**9. L'annuaire de la CNCGP n'est pas toujours à jour.** Partners Patrimoine y figure encore à Le Mans et à Laval, alors que la société (siège à Rennes, SIREN 414703561) a cessé son activité le 15 octobre 2025 selon le répertoire des entreprises, et ses établissements du Mans sont fermés. Comme pour les annuaires de la leçon 3, l'adhésion affichée doit être recoupée avec le registre avant d'accorder les 4 points du critère 3.
 
 ## 4. Ce qu'il reste à faire pour noter ces 20 cabinets en entier
 
