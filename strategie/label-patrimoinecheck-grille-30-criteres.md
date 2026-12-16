@@ -4,7 +4,7 @@
 
 ## 1. Principe
 
-- **100 points**, répartis en 6 familles.
+- **100 points**, répartis en 6 familles : conformité 20, solidité 8, transparence 20, compétences 14, information du public 8, appel mystère 30.
 - **Trois modes de collecte** : données publiques (D), lecture du site du cabinet (S), appel ou demande mystère (M).
 - **Deux étages** : les 24 critères D et S sont notés pour tous les cabinets du périmètre, sans rien leur demander. Les 6 critères M ne sont passés que sur les cabinets présélectionnés.
 - **Critères éliminatoires** : 1, 2, 5 et 6. Un cabinet qui échoue sur l'un d'eux ne peut pas être labellisé, quel que soit son score.
@@ -22,7 +22,7 @@
 | 5 | Absence de sanction | Aucune sanction AMF ou ACPR, aucune présence sur les listes noires | D |
 | 6 | Absence de procédure collective | Ni redressement ni liquidation en cours (BODACC) | D |
 
-### B. Solidité et ancienneté (12 points)
+### B. Solidité et ancienneté (8 points)
 
 | # | Critère | Ce qu'on vérifie | Collecte |
 |---|---|---|---|
@@ -32,7 +32,7 @@
 | 10 | Santé financière | Capitaux propres positifs, quand les comptes sont publics | D |
 | 11 | Taille de l'équipe | Nombre de conseillers identifiés (continuité en cas d'absence ou de départ) | D + S |
 
-### C. Transparence sur la rémunération et l'indépendance (22 points)
+### C. Transparence sur la rémunération et l'indépendance (20 points)
 
 | # | Critère | Ce qu'on vérifie | Collecte |
 |---|---|---|---|
@@ -43,7 +43,7 @@
 | 16 | Partenaires et fournisseurs nommés | Liste des assureurs, plateformes et sociétés de gestion utilisés | S |
 | 17 | Mentions légales complètes | Numéro ORIAS, assurance responsabilité civile professionnelle, médiateur de la consommation, autorités de contrôle | S |
 
-### D. Compétences et étendue du conseil (16 points)
+### D. Compétences et étendue du conseil (14 points)
 
 | # | Critère | Ce qu'on vérifie | Collecte |
 |---|---|---|---|
@@ -53,7 +53,7 @@
 | 21 | Étendue des domaines couverts | Placements, retraite, transmission, fiscalité, immobilier, protection du dirigeant | S |
 | 22 | Travail avec les autres professions | Collaboration affichée avec notaires, avocats, experts-comptables | S |
 
-### E. Qualité de l'information donnée au public (10 points)
+### E. Qualité de l'information donnée au public (8 points)
 
 | # | Critère | Ce qu'on vérifie | Collecte |
 |---|---|---|---|
@@ -62,7 +62,7 @@
 | 25 | Promesses raisonnables | Aucun rendement garanti, aucune promesse de défiscalisation sans mention des risques | S |
 | 26 | Avis clients | Note et nombre d'avis Google, et réponses du cabinet aux avis négatifs | D |
 
-### F. Appel mystère (20 points)
+### F. Appel mystère (30 points)
 
 | # | Critère | Ce qu'on vérifie | Collecte |
 |---|---|---|---|
@@ -119,5 +119,5 @@ Une publication **fin janvier** est tenable. Avant le 15 janvier, il faudrait re
 - **Catégories du palmarès** : par ville, par spécialité (transmission, dirigeants, retraite), ou un classement national unique pour la première édition.
 - **Enregistrement des appels** : ne pas enregistrer sans validation juridique ; un compte rendu écrit daté suffit pour la première édition.
 - **Média partenaire** : la grille doit pouvoir être présentée telle quelle au Revenu ou à un autre titre.
-- **Poids de l'appel mystère** : 20 % aujourd'hui, contre environ 70 % chez Challenges. Monter à 30 ou 35 % en réduisant le bloc « Solidité » rapprocherait la note de l'expérience réelle du client, mais rendrait le palmarès plus dépendant d'un échantillon d'appels réduit.
+- **Poids de l'appel mystère** : porté de 20 à 30 points (décision du 16 décembre 2026), contre environ 70 % chez Challenges. Ne pas aller plus loin tant que chaque cabinet n'est testé que sur deux ou trois appels : la note dépendrait trop d'un seul échange.
 - **Visio** : la proposer est un signal fort chez Challenges (30 % des lauréats contre 11 % des acteurs testés) ; en faire un point bonus ou l'intégrer au critère 27.
