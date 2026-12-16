@@ -66,12 +66,19 @@
 
 | # | Critère | Ce qu'on vérifie | Collecte |
 |---|---|---|---|
-| 27 | Délai de réponse | Réponse à une demande écrite sous 2 jours ouvrés | M |
-| 28 | Découverte avant conseil | Le conseiller pose des questions sur la situation, les objectifs et l'horizon avant de parler de solution | M |
-| 29 | Clarté sur la rémunération | Réponse nette et chiffrée à la question « comment êtes-vous payé ? » | M |
-| 30 | Aucune vente forcée | Pas de produit poussé dès le premier échange, pas de pression, risques mentionnés | M |
+| 27 | Réactivité | Délai de rappel après un message laissé sur le site, délai de réponse à un appel direct, ponctualité au rendez-vous | M |
+| 28 | Découverte complète | Questions sur la situation financière, les objectifs, l'horizon, la tolérance au risque, la capacité à supporter des pertes et l'expérience des placements, avant toute solution | M |
+| 29 | Frais et rémunération | Frais présentés spontanément et chiffrés (frais du cabinet et des supports), réponse nette à « comment êtes-vous payé ? » | M |
+| 30 | Conseil équilibré, écrit et suivi | Avantages et risques présentés ensemble, aucune pression, récapitulatif écrit envoyé après l'échange, documents réglementaires remis (document d'entrée en relation, lettre de mission), suivi proposé | M |
 
-Les critères 27 à 30 sont notés sur un scénario identique pour tous les cabinets, par exemple : « je viens d'hériter de 150 000 €, je ne sais pas quoi en faire ».
+**Scénarios** : trois profils, sur le modèle de Challenges, adaptés aux clients des CGP :
+- un héritier de 60 ans qui vient de recevoir 150 000 € ;
+- un dirigeant de 55 ans qui prépare la cession de son entreprise ;
+- une cadre de 35 ans qui veut placer 30 000 € et préparer sa retraite.
+
+Deux canaux d'entrée par cabinet : un appel direct et un message laissé sur le site pour se faire rappeler.
+
+**Repères de l'AMF** (visites mystères dans les réseaux bancaires, citées par Challenges le 26 novembre 2026) : la capacité à supporter des pertes est de moins en moins évaluée ; la tolérance au risque et l'expérience ne sont abordées qu'une fois sur deux ; des documents ne sont remis qu'une visite sur deux ; les frais ne sont présentés que dans un rendez-vous sur trois. Ces quatre points sont exactement ceux que mesurent les critères 28 à 30, et donnent une base de comparaison publiable.
 
 ## 3. Ce qui est faisable pour janvier
 
@@ -112,3 +119,5 @@ Une publication **fin janvier** est tenable. Avant le 15 janvier, il faudrait re
 - **Catégories du palmarès** : par ville, par spécialité (transmission, dirigeants, retraite), ou un classement national unique pour la première édition.
 - **Enregistrement des appels** : ne pas enregistrer sans validation juridique ; un compte rendu écrit daté suffit pour la première édition.
 - **Média partenaire** : la grille doit pouvoir être présentée telle quelle au Revenu ou à un autre titre.
+- **Poids de l'appel mystère** : 20 % aujourd'hui, contre environ 70 % chez Challenges. Monter à 30 ou 35 % en réduisant le bloc « Solidité » rapprocherait la note de l'expérience réelle du client, mais rendrait le palmarès plus dépendant d'un échantillon d'appels réduit.
+- **Visio** : la proposer est un signal fort chez Challenges (30 % des lauréats contre 11 % des acteurs testés) ; en faire un point bonus ou l'intégrer au critère 27.
