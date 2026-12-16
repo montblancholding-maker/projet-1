@@ -41,12 +41,19 @@ Les six premiers sont les six adhérents de la CNCGP : c'est le seul cas où le 
 
 **7. Quelques signaux à vérifier avant toute publication** : un cabinet sans annonce de dépôt des comptes au BODACC depuis 2010 (FICOMA), un autre avec trois changements dans son administration en trois ans et une perte importante en 2024 (Jean Claude Briant Finances, dont l'activité réelle reste à confirmer). Ce sont des alertes, pas des conclusions : à vérifier au greffe avant de noter.
 
+**8. Aucun des 20 cabinets n'a de site officiel trouvable par recherche web** (recherche nominative du 16 décembre 2026). Les résultats ne renvoient qu'à des annuaires et comparateurs (Perlib, Cleerly, Finalib, Pages Jaunes, Mappy) ou à des pages de concurrents qui citent les cabinets pour se positionner sur « CGP Le Mans » (Rivaria Capital, Hagnéré Patrimoine). Conséquences :
+- les critères 11 à 25 (40 points) ne peuvent être notés que par les documents demandés pendant l'appel mystère : la règle « S ou M » ajoutée après le test devient le cas général, pas l'exception ;
+- un cabinet absent du web n'est pas forcément un mauvais cabinet : il faudra vérifier les fiches Google Maps (qui affichent parfois un site) avant de conclure ;
+- c'est aussi un argument commercial pour PatrimoineCheck : ces cabinets sont invisibles en ligne, une fiche vérifiée leur apporte une présence qu'ils n'ont pas.
+
+Jean Claude Briant Finances apparaît dans la presse comme un groupe d'investissement immobilier (enseigne Etoile du Maine, financement de la reprise des Nouvelles Galeries), pas comme un cabinet de conseil aux particuliers : **à retirer de l'échantillon** et à remplacer par ABF Conseil ou Partners Patrimoine (membres CNCGP du Mans non encore identifiés au répertoire Sirene).
+
 ## 4. Ce qu'il reste à faire pour noter ces 20 cabinets en entier
 
 | Étape | Critères | Temps estimé | Qui |
 |---|---|---|---|
 | ORIAS, AMF, associations | 1, 2, 3, 4, 5 | 5 à 10 min par cabinet | À la main |
-| Lecture des sites | 11 à 25 | 15 à 20 min par cabinet ayant un site | À la main, ou automatique si les sites sont autorisés dans cette session |
+| Lecture des sites, ou des documents reçus après l'appel | 11 à 25 | 15 à 20 min par cabinet (aucun site trouvé sur les 20 : vérifier Google Maps) | À la main |
 | Avis Google | 26 | 2 min par cabinet | À la main |
 | Appel mystère | 27 à 30 | 30 à 45 min par contact | Enquêteur, à partir du 6 janvier |
 
