@@ -71,3 +71,17 @@
 - L'indexation réelle par Google : Search Console, rapport « Pages ».
 - Les pages au-delà des 100 premières explorées.
 - Le rendu final des pages : l'anti-robots Vercel bloque aussi les requêtes de Claude.
+
+---
+
+## 6. État d'avancement (17 décembre 2026)
+
+| Action | État |
+|---|---|
+| Relancer l'audit sur 500 pages | **Fait** : limite passée à 500, audit lancé. |
+| Suivi de positions | **Abandonné** : l'abonnement est coupé le 18 décembre, le suivi n'aurait collecté qu'un jour de données. |
+| URL à paramètres | **Déjà en place** : /conseillers déclare une balise canonique vers /conseillers. |
+| Données structurées des guides | **Déjà en place** (Article et fil d'Ariane). Le « 0 » de Semrush est un défaut de détection. |
+| Titres trop longs et H1 identique au titre | **Fait** sur la branche `claude/seo-titres-audit-semrush` du dépôt patrimoinecheck (pas encore en production) : 7 guides ont un titre Google distinct du H1, et /outils, /guides, /cgp et les indicateurs de l'observatoire ont un titre de 60 caractères au plus. |
+| Pages ville trop courtes | À faire : dépend des données de chaque ville. |
+| Fiches cabinets indexables | À décider : lancer les contrôles ORIAS et association sur toutes les fiches. |
