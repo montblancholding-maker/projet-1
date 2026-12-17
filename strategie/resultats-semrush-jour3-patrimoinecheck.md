@@ -121,7 +121,7 @@ Ces concurrents ont des liens de **grands médias**, obtenus par des études chi
 | agoravox.fr, legavox.fr, legalnest.fr | 34 | cleerly |
 
 **Ce qu'il faut en retenir :**
-- **data.gouv.fr** fait des liens vers les deux concurrents : ce sont les « réutilisations » de jeux de données publics. L'Observatoire PatrimoineCheck utilise des données publiques (AMF, ORIAS, INSEE) : **déclarer l'Observatoire comme réutilisation sur data.gouv.fr** donne un lien gratuit d'un site d'autorité 80.
+- **data.gouv.fr** fait des liens vers les deux concurrents, probablement via des « réutilisations » de jeux de données publics (à vérifier sur data.gouv.fr). L'Observatoire PatrimoineCheck utilise des données publiques (AMF, ORIAS, INSEE) : **déclarer l'Observatoire comme réutilisation sur data.gouv.fr** donne un lien gratuit d'un site d'autorité 80.
 - **pappers.fr, gowork.fr, europages.fr** : fiches d'entreprise. Créer ou compléter la fiche de la société éditrice avec le lien du site.
 - **jaimelesstartups.fr** fait des liens vers les trois concurrents : à contacter en priorité.
 - Les grands médias (Le Point, Les Échos, Capital, 20 Minutes) : angle « chiffres de l'Observatoire ».
