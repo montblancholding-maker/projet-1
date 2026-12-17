@@ -90,17 +90,96 @@ advisor-index.fr, l'autre concurrent analysé, n'a aucun lien exploitable : seul
 
 ---
 
-## 4. À faire avant la coupure de l'abonnement (exports depuis l'interface, sans unités API)
+### Suite de la liste de cabinet-gestion-patrimoine.fr (rangs 51 à 90)
+Presque uniquement des **cabinets de CGP**, ce qui confirme que c'est la première source de liens d'un annuaire :
+conseil-propice.fr, fimaris.fr, garonne-patrimoine.com, dbi-patrimoine.fr, jg-conseil.com, renaissancepatrimoine.fr, adpatrimoine.fr, atgestionprivee.com, heilys.fr, idpstrategie.fr, nicolasrenaud.fr, patrimeogestionprivee.fr, genesispatrimoineconseil.com, dab-invest-patrimoine.fr, epona-patrimoine.fr, harmony-patrimoine.fr, humanafinances.fr, malletconseils.fr, nc-patrimoine.fr, optimavi.fr, 2xlinvest.fr.
+→ À croiser avec la base de PatrimoineCheck : ces cabinets sont à la fois des prospects pour l'offre « cabinets fondateurs » et des sources de liens.
 
-1. **Audit du site** (relancé sur 500 pages) : une fois terminé, Site Audit → Problèmes → Exporter.
-2. **Liens de cabinet-gestion-patrimoine.fr au complet** : Analyse des backlinks → Domaines référents → Exporter (la liste ci-dessus n'en montre que 50).
-3. **Backlink Gap** entre cabinet-gestion-patrimoine.fr, perlib.fr, cleerly.fr et patrimoinecheck.com : la liste des sites qui font des liens vers les concurrents et pas vers vous.
-4. **Keyword Magic Tool** sur « gestion de patrimoine » et « succession », onglet Questions → Exporter : matière des futures FAQ.
+### Sites qui font des liens vers perlib.fr et cleerly.fr (domaines en .fr)
+Ces concurrents ont des liens de **grands médias**, obtenus par des études chiffrées et des prises de parole :
 
-## 5. Après Semrush : les outils gratuits qui prennent le relais
+| Site | AS | Lien vers |
+|---|---|---|
+| 20minutes.fr | 82 | perlib |
+| data.gouv.fr | 80 | perlib, cleerly |
+| lesechos.fr | 74 | perlib |
+| pappers.fr | 69-70 | perlib, cleerly |
+| lepoint.fr | 67 | perlib (26 liens) |
+| europe1.fr | 65 | perlib |
+| doctissimo.fr | 64 | perlib |
+| capital.fr | 59 | perlib |
+| latribune.fr | 59 | perlib |
+| mediapart.fr (blogs) | 58 | cleerly |
+| slate.fr | 57 | perlib |
+| pleinevie.fr | 52 | perlib, cleerly |
+| finance-heros.fr | 50 | perlib, cleerly |
+| mes-allocs.fr | 50 | cleerly |
+| ideal-investisseur.fr | 47 | perlib |
+| caminteresse.fr, planet.fr | 45-46 | perlib, cleerly |
+| gowork.fr, europages.fr, francesoir.fr | 43-45 | perlib, cleerly |
+| jaimelesstartups.fr | 38 | perlib, cleerly, cabinet-gestion-patrimoine |
+| agoravox.fr, legavox.fr, legalnest.fr | 34 | cleerly |
+
+**Ce qu'il faut en retenir :**
+- **data.gouv.fr** fait des liens vers les deux concurrents : ce sont les « réutilisations » de jeux de données publics. L'Observatoire PatrimoineCheck utilise des données publiques (AMF, ORIAS, INSEE) : **déclarer l'Observatoire comme réutilisation sur data.gouv.fr** donne un lien gratuit d'un site d'autorité 80.
+- **pappers.fr, gowork.fr, europages.fr** : fiches d'entreprise. Créer ou compléter la fiche de la société éditrice avec le lien du site.
+- **jaimelesstartups.fr** fait des liens vers les trois concurrents : à contacter en priorité.
+- Les grands médias (Le Point, Les Échos, Capital, 20 Minutes) : angle « chiffres de l'Observatoire ».
+
+---
+
+## 4. Questions des internautes (matière pour les guides et les FAQ)
+
+### Autour du choix du conseiller (petits volumes, difficulté quasi nulle)
+| Question | Volume | Difficulté | Guide existant |
+|---|---|---|---|
+| combien coûte un conseiller en gestion de patrimoine | 70 | 17 | combien-coute-un-conseiller |
+| comment devenir conseiller en gestion de patrimoine | 70 | 20 | aucun (angle B2B ou recrutement) |
+| en quoi consiste la gestion de patrimoine | 40 | 0 | pourquoi-un-conseiller |
+| comment choisir son / un conseiller en gestion de patrimoine | 30 + 30 + 20 | 0 | choisir-son-conseiller |
+| pourquoi choisir un conseiller en gestion de patrimoine | 30 | 0 | pourquoi-un-conseiller |
+| combien gagne un conseiller en gestion de patrimoine | 20 | 0 | aucun |
+| comment est rémunéré / se rémunère un conseiller | 20 + 20 | 0 | comment-un-conseiller-est-paye |
+| comment trouver un (bon) conseiller en gestion de patrimoine | 20 + 20 | 0 | choisir-son-conseiller |
+| comment prospecter / trouver des clients en gestion de patrimoine | 20 + 20 | 0 | rapport-marketing-2026 (côté CGP) |
+
+→ Les guides existants couvrent déjà ces questions. Il suffit d'**ajouter chaque question telle quelle en intertitre ou en FAQ** dans le guide correspondant.
+
+### Autour de l'héritage (gros volumes, difficulté faible) : un guide manque
+| Question | Volume | Difficulté |
+|---|---|---|
+| peut-on refuser un héritage (et variantes) | 720 + 260 + 110 | 15 à 26 |
+| peut-on refuser un héritage avec des dettes | 210 + 140 | 12 |
+| combien prend l'État sur un héritage | 320 + 140 | 19 à 28 |
+| doit-on déclarer un héritage aux impôts sur le revenu (3 graphies) | 320 + 210 + 140 | 30 à 35 |
+| quels sont les frais pour une avance sur héritage | 210 | 8 |
+| comment savoir si on a un héritage caché / en cours | 210 + 140 | 13 à 19 |
+| quel est le taux d'imposition sur un héritage | 170 | 30 |
+| peut-on demander sa part d'héritage avant le décès | 140 | 16 |
+| à partir de quelle somme un héritage est imposable | 140 | 22 |
+| combien de temps pour toucher un héritage | 110 | 11 |
+| doit-on déclarer un héritage à la CAF | 110 | 18 |
+
+→ **Créer un guide « Refuser un héritage : quand, comment, avec des dettes »** (environ 1 440 recherches par mois cumulées, difficulté 12 à 26). Aucun guide actuel n'y est consacré.
+→ **Enrichir le guide `heritage-recu`** avec une FAQ : impôts sur le revenu, CAF, délai pour toucher l'argent, taux d'imposition, seuil d'imposition (environ 1 600 recherches par mois cumulées).
+
+---
+
+## 5. Second audit du site (500 pages, 17 décembre 2026)
+
+| Problème | Nombre | Verdict |
+|---|---|---|
+| Erreurs 4xx | 268 pages | **Très probablement un faux positif** : ce sont des adresses `/conseillers?ville=…`, `?projet=…`, `?vue=…`. Le code de cette page ne renvoie jamais d'erreur. Le robot de Semrush a sans doute dépassé la règle Vercel « Limite pages sensibles » (200 requêtes par minute et par adresse IP sur /conseillers et /cabinet), qui répond par une erreur 429. |
+| Liens internes cassés | 493 | Même cause : ce sont les liens vers ces mêmes adresses. |
+| Pages incorrectes dans le sitemap | 67 | Pages ville du plan du site (/conseillers/cannes, /antibes, /versailles…), même cause probable. |
+| Pages bloquées | 97 | Fiches en `noindex` voulu (règle d'indexation). |
+
+**À vérifier dans la Search Console**, rubrique « Paramètres → Statistiques sur l'exploration » : si Googlebot reçoit aussi des erreurs 429, la limite de 200 requêtes par minute est trop basse pour lui et il faut l'exclure de la règle. Le premier audit (100 pages) n'avait trouvé aucune erreur.
+
+## 6. Après Semrush : les outils gratuits qui prennent le relais
 
 - **Google Search Console** : positions réelles, clics, pages indexées. Remplace le suivi de positions.
 - **Bing Webmaster Tools** : même chose pour Bing.
 - **PageSpeed Insights** : vitesse réelle des pages.
 
-Budget restant : environ 5 600 unités API à la fin de cette session.
+Budget : 180 unités API restantes. Tout le budget utile a été dépensé.
