@@ -1,74 +1,73 @@
 # Audit technique de patrimoinecheck.com : plan d'action
 
-*Source : Semrush Site Audit, projet 32412330, audit terminé le 17 décembre 2026. Données lues avec le connecteur Semrush.*
+*Source : Semrush Site Audit, projet 32412330, audit terminé le 17 décembre 2026, croisé avec le code du site (dépôt `patrimoinecheck`, commit 2b76a2b) et la configuration Vercel.*
 
 ---
 
-## 1. Ce que couvre l'audit (et ce qu'il ne couvre pas)
+## 1. En résumé
+
+- **Le site est techniquement sain** : 0 erreur, aucun lien cassé, HTTPS en ordre, toutes les pages à 2 clics maximum de l'accueil.
+- **Les 26 pages « bloquées » le sont volontairement** : c'est la règle d'indexation du site, pas un bug (détail au point 3).
+- **L'audit n'a vu que 100 pages** sur environ 250 dans le plan du site : il faut le relancer avec une limite plus haute.
+- Les vrais chantiers SEO portent sur le **contenu** (pages ville trop courtes, fiches cabinets pas encore indexables) plus que sur la technique.
+
+---
+
+## 2. Ce que couvre l'audit
 
 | Élément | Valeur | Conséquence |
 |---|---|---|
-| Pages explorées | **100 sur une limite de 100** | La limite est atteinte : **le site n'a pas été audité en entier.** Les fiches de cabinets et les pages ville au-delà des 100 premières n'ont pas été vérifiées. |
-| Rendu JavaScript | Désactivé | Si une partie du contenu ou des liens est générée en JavaScript, Semrush ne l'a pas vue. |
-| Profondeur | 5 pages à 0 clic, 75 à 1 clic, 20 à 2 clics | Bonne architecture : tout est à 2 clics maximum de l'accueil. |
-| Erreurs | **0** | Aucune page cassée, aucune erreur serveur, aucun lien interne cassé, HTTPS en ordre. |
-| Avertissements | 85 | Détail ci-dessous. |
-| Remarques | 29 | Détail ci-dessous. |
-| Balisage | Open Graph et Twitter Card sur 95 pages, **Schema.org sur 0 page** | Aucune donnée structurée pour Google. |
+| Pages explorées | **100 sur une limite de 100** | Limite atteinte. Le plan du site compte **253 adresses** : plus de la moitié du site n'a pas été auditée. |
+| Rendu JavaScript | Désactivé | Sans conséquence ici : le site (Next.js) envoie son contenu dans le HTML. |
+| Profondeur | 5 pages à 0 clic, 75 à 1 clic, 20 à 2 clics | Très bonne architecture. |
+| Erreurs | **0** | |
+| Avertissements / remarques | 85 / 29 | Détail ci-dessous. |
+| Balisage détecté par Semrush | Open Graph et Twitter Card sur 95 pages, **Schema.org sur 0 page** | Pourtant le code ajoute des données structurées (fil d'Ariane sur les pages ville, accueil, fiches). À vérifier avec le test des résultats enrichis de Google (point 7). |
 
 ---
 
-## 2. Les problèmes trouvés
+## 3. Les problèmes trouvés, et ce qu'ils valent vraiment
 
-| Problème Semrush | Pages | Exemples |
+| Problème Semrush | Pages | Verdict après lecture du code |
 |---|---|---|
-| **Bloquées pour l'exploration** (issue 4) | **26** | 24 fiches /cabinet/… (alti-conseil-paris, bac-holding-paris, fipatex-courtage-lyon…), /mentions-legales, /confidentialite |
-| Faible ratio texte / HTML (issue 112) | 61 | Presque tout le site (remarque Semrush, pas une erreur) |
-| H1 identique au titre (issue 105) | 10 | 8 guides (/guides/choisir-son-conseiller, /guides/assurance-vie…), /conseillers/toulouse, /conseillers/bordeaux |
-| Titre trop long (issue 102) | 6 | /outils, /guides, /cgp, /guides/pourquoi-un-conseiller, /guides/ce-que-rapporte-un-conseiller, /observatoire/indicateurs/nombre-de-cif |
-| Contenu trop court (issue 117) | 5 | **/conseillers/le-havre, /conseillers/brest, /conseillers/auxerre**, /cgp/guides, /opposition |
-| Méta-description absente (issue 106) | 3 | /cgu, /cgv, /opposition |
-| Une seule page lien interne vers la page (issue 213) | 3 | /conseillers?projet=bourse, /conseillers?projet=prevoyance, /conseillers?rdv=ligne&page=3 |
-| Redirections | 2 | |
+| **Bloquées pour l'exploration** (issue 4) | 26 | **Voulu.** 24 fiches /cabinet/… sont en `noindex, follow` parce qu'elles n'ont encore ni avis publié, ni contrôle réussi, ni 4 faits déclarés (`src/lib/indexable.ts`). Les 2 fiches `exemple-…` sont les cabinets fictifs de démonstration pour la vente, volontairement hors moteurs. /mentions-legales et /confidentialite : normal. |
+| Faible ratio texte / HTML (issue 112) | 61 | Remarque Semrush sans conséquence démontrée. À ignorer. |
+| H1 identique au titre (issue 105) | 10 | Mineur. 8 guides, /conseillers/toulouse, /conseillers/bordeaux. |
+| Titre trop long (issue 102) | 6 | Mineur. /outils, /guides, /cgp, /guides/pourquoi-un-conseiller, /guides/ce-que-rapporte-un-conseiller, /observatoire/indicateurs/nombre-de-cif. |
+| **Contenu trop court** (issue 117) | 5 | **À traiter** pour /conseillers/le-havre, /conseillers/brest, /conseillers/auxerre (pages cibles « cgp + ville »). /cgp/guides et /opposition : secondaire. |
+| Méta-description absente (issue 106) | 3 | /cgu, /cgv, /opposition : sans importance. |
+| Une seule page fait un lien vers la page (issue 213) | 3 | URL à paramètres : /conseillers?projet=bourse, ?projet=prevoyance, ?rdv=ligne&page=3. |
 
-**À noter :** deux fiches en ligne s'appellent `/cabinet/exemple-talvere-patrimoine` et `/cabinet/exemple-lisiere-conseil`. Ce sont visiblement des **cabinets de démonstration** restés en production.
+**Sur la protection Vercel :** l'anti-robots est actif en mode « challenge » sur tout le site (sauf robots.txt, sitemap.xml, llms.txt). Vercel laisse passer les robots vérifiés (Googlebot, Bingbot, et Semrush puisqu'il a pu explorer). En revanche, **les outils non vérifiés sont bloqués**, et c'est le cas de certains robots d'IA. À surveiller si la visibilité dans ChatGPT ou Perplexity est un objectif.
 
 ---
 
-## 3. Plan d'action
+## 4. Plan d'action
 
 ### À faire tout de suite
 
-1. **Supprimer les fiches de démonstration** `exemple-talvere-patrimoine` et `exemple-lisiere-conseil` (réponse 410 ou 404, et retrait du sitemap). Un faux cabinet sur un site dont la promesse est « vérifier son conseiller » est un risque de crédibilité, et un risque juridique s'il ressemble à un vrai.
-2. **Comprendre pourquoi 24 fiches de cabinets sont bloquées.** Semrush classe ici les pages bloquées par robots.txt, par une balise `noindex` ou par un en-tête `X-Robots-Tag`. Il faut vérifier lequel des trois.
-   - Si le blocage est **voulu** (fiche non revendiquée, données pas encore vérifiées) : c'est cohérent, mais il faut alors retirer ces fiches du sitemap et décider quand elles deviennent indexables.
-   - Si le blocage est **involontaire** : c'est la priorité n° 1. Les résultats du jour 2 montrent que les fiches de cabinets nommés sont un moteur de trafic chez le concurrent (« valoria capital » 1 300 recherches, « prosper conseil » 1 300…).
-   - /mentions-legales et /confidentialite en `noindex` : c'est normal, rien à faire.
-3. **Relancer l'audit sur tout le site** : remonter la limite de pages (au moins 1 000, ou le nombre réel de pages plus une marge) et activer le rendu JavaScript si le site est une application Next.js, React ou équivalent. Sinon, on corrige sans savoir ce qu'il y a dans les autres pages.
+1. **Relancer l'audit sur tout le site** avec une limite de 500 pages, et le programmer chaque semaine. Le connecteur n'indique aucun coût en unités API pour cette action : elle consomme le quota de pages d'audit de l'abonnement. C'est la seule façon de voir les pages ville et les fiches au-delà des 100 premières.
+2. **Mettre en place le suivi de positions** (Position Tracking, déjà activé dans le projet) sur les 50 à 100 requêtes prioritaires : « cgp + ville », « simulateur succession », questions de succession. C'est la donnée qui manquera le plus après l'essai.
 
 ### Ensuite (pages qui rapportent)
 
-4. **Étoffer les pages ville trop courtes** (Le Havre, Brest, Auxerre, puis toutes les villes dans le même cas une fois le site entier audité). Les pages ville sont la cible principale (« cgp + ville »). Ajouter : nombre de cabinets et de CIF dans la ville, frais moyens, questions fréquentes locales, liens vers les fiches et vers les villes voisines.
-5. **Ajouter des données structurées** (0 page aujourd'hui) :
-   - fiches cabinet : `FinancialService` (ou `LocalBusiness`) avec adresse, et `BreadcrumbList` ;
-   - pages ville : `BreadcrumbList` et `ItemList` des cabinets ;
-   - guides : `Article` et `FAQPage` si la page contient de vraies questions-réponses ;
-   - accueil : `Organization` et `WebSite`.
-   Ne jamais déclarer de notes ou d'avis (`AggregateRating`) qui ne seraient pas réels et visibles sur la page.
-6. **Gérer les URL à paramètres** (`/conseillers?projet=…`, `?rdv=ligne&page=3`) : soit balise canonique vers `/conseillers`, soit vraies pages dédiées et indexables si la combinaison a un volume de recherche (par exemple « conseiller patrimoine prévoyance »). Ne pas laisser des centaines de combinaisons de filtres explorables.
+3. **Étoffer les pages ville trop courtes** (Le Havre, Brest, Auxerre, puis toutes celles dans le même cas une fois l'audit complet). Ajouter : nombre de cabinets et de CIF dans la ville, honoraires constatés, questions fréquentes locales, liens vers les villes voisines.
+4. **Faire passer les fiches cabinets au-dessus du seuil d'indexation.** C'est le principal levier : le concurrent cabinet-gestion-patrimoine.fr capte du trafic sur les noms de cabinets (« valoria capital » 1 300 recherches par mois, « prosper conseil » 1 300). Une fiche devient indexable dès qu'elle a un avis publié, un contrôle réussi (ORIAS, association, RC pro, sanctions) ou 4 faits déclarés.
+   - Piste rapide : les **contrôles ORIAS et association** sont faisables sans le cabinet. Si une fiche contrôlée devient indexable automatiquement, lancer ces contrôles sur toutes les fiches ouvre des centaines de pages aux moteurs.
+   - Le seuil de 4 faits est noté dans le code comme une « hypothèse de départ, à revoir avec la Search Console ».
+5. **URL à paramètres** (`/conseillers?projet=…`) : ajouter une balise canonique vers `/conseillers`, ou créer de vraies pages dédiées là où il existe un volume de recherche (« conseiller patrimoine prévoyance »).
 
-### Améliorations rapides (faible impact, 1 heure de travail)
+### Améliorations rapides (1 heure de travail)
 
-7. **Raccourcir les 6 titres trop longs** (viser 50 à 60 caractères, mot-clé principal en premier).
-8. **Différencier le H1 et le titre** sur les 10 pages concernées. Ce n'est pas une erreur, mais c'est une occasion de couvrir une variante de la requête (titre : « Choisir son conseiller en gestion de patrimoine : 7 critères » ; H1 : « Comment choisir son CGP ? »).
-9. **Méta-descriptions** sur /cgu, /cgv, /opposition : facultatif, ces pages n'ont pas vocation à attirer du trafic.
-10. **Ratio texte / HTML faible** : à ignorer pour l'instant. C'est une remarque Semrush sans conséquence démontrée ; elle disparaîtra en partie avec les points 4 et 5.
+6. Raccourcir les **6 titres trop longs** (50 à 60 caractères, mot-clé principal en premier).
+7. **Vérifier les données structurées** de l'accueil, d'une page ville et d'une fiche indexable avec le test des résultats enrichis de Google, puisque Semrush n'en détecte aucune. Ajouter `Article` et `FAQPage` sur les guides, qui n'en ont pas.
+8. Différencier H1 et titre sur les 10 pages concernées, pour couvrir une variante de la requête.
 
 ---
 
-## 4. Ce qui n'a pas pu être vérifié
+## 5. Ce qui n'a pas pu être vérifié
 
-- Le robots.txt, le sitemap et la balise exacte qui bloque les fiches : le site n'était pas accessible depuis l'environnement de Claude au moment de l'analyse.
-- Les Core Web Vitals (vitesse réelle) : il faut PageSpeed Insights ou la Search Console.
-- L'indexation réelle par Google : il faut la Search Console (rapport « Pages »).
-- Toutes les pages au-delà des 100 premières explorées.
+- Les Core Web Vitals (vitesse réelle) : PageSpeed Insights ou Search Console.
+- L'indexation réelle par Google : Search Console, rapport « Pages ».
+- Les pages au-delà des 100 premières explorées.
+- Le rendu final des pages : l'anti-robots Vercel bloque aussi les requêtes de Claude.
