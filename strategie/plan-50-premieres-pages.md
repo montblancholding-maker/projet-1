@@ -92,6 +92,22 @@
 | 49 | /expatries | gestion de patrimoine expatrié, retraite expatrié | 620 | 12–22 | Guide | CGP spécialiste expatriés |
 | 50 | /placer-100000-euros | investir 100000 euros, placer 100000 euros | 210 | 16–19 | Guide | Bilan patrimonial gratuit |
 
+## Pages employeur à tester (5 pages, en plus des 50)
+
+*Idée reprise de Wealthtender, qui en a 122 (voir `analyse-wealthtender.md`). **Volume à vérifier dans Semrush avant toute rédaction** : ces pages ne sont pas comptées dans le potentiel total, et les mots-clés sont des hypothèses.*
+
+| # | URL | Mots-clés envisagés | Vol. | KD | Type | Appel à l'action |
+|---|---|---|---|---|---|---|
+| E1 | /salaries/airbus | cgp salariés airbus, épargne salariale airbus | à vérifier | à vérifier | Page employeur | CGP spécialiste épargne salariale |
+| E2 | /salaries/totalenergies | cgp salariés totalenergies, épargne salariale totalenergies | à vérifier | à vérifier | Page employeur | CGP spécialiste épargne salariale |
+| E3 | /salaries/lvmh | cgp salariés lvmh, épargne salariale lvmh | à vérifier | à vérifier | Page employeur | CGP spécialiste épargne salariale |
+| E4 | /salaries/sanofi | cgp salariés sanofi, épargne salariale sanofi | à vérifier | à vérifier | Page employeur | CGP spécialiste épargne salariale |
+| E5 | /salaries/thales | cgp salariés thales, épargne salariale thales | à vérifier | à vérifier | Page employeur | CGP spécialiste épargne salariale |
+
+- **Contenu** : épargne salariale, actionnariat salarié, actions gratuites, retraite supplémentaire, départ de l'entreprise. Dispositifs propres à chaque groupe à vérifier sur des sources publiques.
+- **Format** : questions-réponses signées par un CGP qui suit déjà des salariés du groupe.
+- **Prudence** : nom de l'entreprise en texte seulement, sans logo, avec la mention « site indépendant, sans lien avec [entreprise] ».
+
 ---
 
 ## Potentiel total
